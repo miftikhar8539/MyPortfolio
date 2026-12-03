@@ -791,6 +791,20 @@ document.querySelectorAll('.soc[data-icon]').forEach(a=>{
   if(a.getAttribute('href') !== '#'){ a.target = '_blank'; a.rel = 'noopener'; }
 });
 
+// ---- in-page links: smooth scroll without adding #section to the URL ----
+const scrollMode = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+document.addEventListener("click", (e)=>{
+  const a = e.target.closest('a[href^="#"]');
+  if(!a) return;
+  e.preventDefault();
+  const id = a.getAttribute("href").slice(1);
+  if(id === "top"){ window.scrollTo({top:0, behavior:scrollMode}); return; }
+  const target = id && document.getElementById(id);
+  if(target) target.scrollIntoView({behavior:scrollMode, block:"start"});
+});
+// if the page was opened with a #hash, keep the URL clean
+if(location.hash) history.replaceState(null, "", location.pathname + location.search);
+
 // ---- mobile nav toggle ----
 const navToggle = document.getElementById('navToggle');
 const navMobile = document.getElementById('navMobile');
