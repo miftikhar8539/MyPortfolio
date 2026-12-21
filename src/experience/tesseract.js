@@ -1,15 +1,15 @@
-// Exact #5 "Tesseract" 4D Polytope WebGL Engine ported from Five_Luxe_Motions.html
-// Includes GLX (WebGL2/WebGL1), HDR Post (bloom pyramid + DOF + ACES + CA + grain),
-// adaptive Gov quality governor, all 6 exact golden-ratio regular 4D polychora,
-// interactive drag-to-rotate, click/tap-to-morph, automatic 2D fallback, and
-// IntersectionObserver pause whenever the Hero scrolls out of view.
+// Exact #5 "Tesseract" 4D Polytope WebGL Engine (Sharpened Production Edition)
+// Includes GLX (WebGL2/WebGL1), crisp HDR Post (tight bloom + ACES, DOF/CA off),
+// high-floor Gov quality governor (1.0 start, 0.85 floor), all 6 exact golden-ratio
+// regular 4D polychora, drag-to-rotate, 3.5s auto-morph, automatic 2D fallback,
+// and IntersectionObserver pause whenever the Hero scrolls out of view.
 
 const QP = new URLSearchParams(location.search);
 const LOWMEM =
   QP.has('lowmem') ||
   (navigator.deviceMemory && navigator.deviceMemory <= 4) ||
   (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
-const DPR = Math.min(window.devicePixelRatio || 1, LOWMEM ? 1.5 : 2);
+const getDpr = () => Math.min(window.devicePixelRatio || 1, 2);
 const COARSE = window.matchMedia('(pointer: coarse)').matches;
 const MOBILE = COARSE || Math.min(screen.width, screen.height) < 760;
 const FORCE1 = QP.has('gl1');
@@ -78,7 +78,7 @@ function GLX(canvas) {
   if (NOGL) throw new Error('WebGL disabled');
   const o = {
     alpha: false,
-    antialias: false,
+    antialias: true,
     depth: true,
     stencil: false,
     premultipliedAlpha: false,
@@ -443,11 +443,10 @@ FRAG=vec4(c,1.);}`;
 
 class Gov {
   constructor(start, min, max) {
-    const k = LOWMEM ? 0.82 : 1;
     this.cap = false;
-    this.s = start * k;
-    this.min = min * k;
-    this.max = max * k;
+    this.s = start;
+    this.min = min;
+    this.max = max;
     this.ema = 16.7;
     this.t = 0;
     this.cool = 0;
@@ -460,13 +459,13 @@ class Gov {
     this.ema += (Math.min(ms, 120) - this.ema) * 0.08;
     if (this.t < 1500) return false;
     if (this.cool > 0) { this.cool -= ms; return false; }
-    const hi = this.cap ? 40 : 20.5;
-    const lo = this.cap ? -1 : 12.5;
+    const hi = this.cap ? 40 : 22.0;
+    const lo = this.cap ? -1 : 13.0;
     if (this.ema > hi) { this.bad += ms; this.good = 0; }
     else if (this.ema < lo) { this.good += ms; this.bad = 0; }
     else { this.good = 0; this.bad = Math.max(0, this.bad - ms * 0.5); }
-    if (this.bad > 450 && this.s > this.min + 1e-3) { this.s = Math.max(this.min, this.s * 0.8); this.bad = 0; this.cool = 900; return true; }
-    if (this.good > 5000 && this.s < this.max - 1e-3) { this.s = Math.min(this.max, this.s * 1.12); this.good = 0; this.cool = 1500; return true; }
+    if (this.bad > 500 && this.s > this.min + 1e-3) { this.s = Math.max(this.min, this.s * 0.92); this.bad = 0; this.cool = 900; return true; }
+    if (this.good > 4000 && this.s < this.max - 1e-3) { this.s = Math.min(this.max, this.s * 1.08); this.good = 0; this.cool = 1500; return true; }
     return false;
   }
 }
@@ -523,11 +522,12 @@ function createFallback2D(canvas, heroSection) {
   return {
     gov: null,
     resize(w, h) {
+      const dpr = getDpr();
       W = w;
       H = h;
-      c.width = Math.round(w * DPR);
-      c.height = Math.round(h * DPR);
-      ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+      c.width = Math.round(w * dpr);
+      c.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       P = Array.from({ length: Math.min(260, Math.round((w * h) / 3600)) }, (_, i) => ({
         x: Math.random() * w,
         y: Math.random() * h,
@@ -572,7 +572,7 @@ function createTesseractCore(canvas, heroSection) {
   const X = GLX(canvas);
   const gl = X.gl;
   if (!X.inst) throw new Error('instancing unavailable');
-  const post = Post(X, { dof: true });
+  const post = Post(X, { dof: false });
 
   // Exact 4D regular polychora (golden ratio coordinates)
   const PHI = (1 + Math.sqrt(5)) / 2;
@@ -696,9 +696,9 @@ function createTesseractCore(canvas, heroSection) {
     return c;
   }
 
-  // Instanced tube & vertex sphere templates
-  const SEG = LOWQ ? 8 : LOWMEM ? 9 : MOBILE ? 12 : 18;
-  const SIDES = LOWMEM ? 5 : MOBILE ? 6 : 9;
+  // Crisp instanced tube & vertex sphere templates
+  const SEG = LOWQ ? 12 : MOBILE ? 14 : 20;
+  const SIDES = LOWQ ? 6 : MOBILE ? 8 : 10;
   const tv = [];
   const ti = [];
   for (let s = 0; s <= SEG; s++) for (let a = 0; a <= SIDES; a++) tv.push(s / SEG, (a / SIDES) * TAU);
@@ -843,7 +843,8 @@ vec3 c=vec3(.0042,.0034,.0030)+vec3(.028,.018,.011)*exp(-r*r*2.6)+vec3(.008,.005
     hover(p) { hx = p ? p.x / p.w - 0.5 : 0; hy = p ? p.y / p.h - 0.5 : 0; },
   });
 
-  const gov = new Gov(MOBILE ? 0.65 : DPR > 1.5 ? 0.75 : 1, MOBILE ? 0.42 : 0.5, MOBILE ? 0.85 : 1);
+  // Lock quality governor high: native 1.0 start on desktop & mobile, strict 0.85 minimum floor
+  const gov = new Gov(1.0, 0.85, 1.0);
   let cssW = 1;
   let cssH = 1;
   let cw = 1;
@@ -854,10 +855,11 @@ vec3 c=vec3(.0042,.0034,.0030)+vec3(.028,.018,.011)*exp(-r*r*2.6)+vec3(.008,.005
     gov,
     resetMorphTimer() { morphTimer = 0; },
     resize(w, h) {
+      const dpr = getDpr();
       cssW = w;
       cssH = h;
-      cw = Math.max(2, Math.round(w * DPR));
-      ch = Math.max(2, Math.round(h * DPR));
+      cw = Math.max(2, Math.round(w * dpr));
+      ch = Math.max(2, Math.round(h * dpr));
       canvas.width = cw;
       canvas.height = ch;
       applyScale();
@@ -907,7 +909,8 @@ vec3 c=vec3(.0042,.0034,.0030)+vec3(.028,.018,.011)*exp(-r*r*2.6)+vec3(.008,.005
       const shiftY = portrait ? -0.18 : 0;
       const VP = M4.mul(M4.persp(fov, asp, 0.1, 80, shiftX, shiftY), M4.look(eye, [0, 0, 0], [0, 1, 0]));
       const pop = scaleT > 0 ? 1 + Math.sin(Math.min(1, scale) * PI) * 0.06 : 1;
-      const u = { uR4: R4, uVP: VP, uRad: cur.rad, uCut: cut, uScale: Math.max(0, scale) * pop, uCam: eye, uFoc: D, uDk: 0.2, uFogS: D - 1.5 };
+      const radScale = MOBILE || portrait ? 1.18 : 1.05;
+      const u = { uR4: R4, uVP: VP, uRad: cur.rad * radScale, uCut: cut, uScale: Math.max(0, scale) * pop, uCam: eye, uFoc: D, uDk: 0, uFogS: D - 1.5 };
 
       X.reset();
       post.begin();
@@ -935,7 +938,7 @@ vec3 c=vec3(.0042,.0034,.0030)+vec3(.028,.018,.011)*exp(-r*r*2.6)+vec3(.008,.005
       X.attrs([]);
       gl.disable(gl.DEPTH_TEST);
       post.run(
-        { exp: 0.88, bloom: 0.46, thr: 1.12, spread: 1.15, ca: 0.007, grain: 0.032, vig: 0.52, sat: 1.05, lift: [0.001, 0.0005, 0.0002], gain: [1.02, 1, 0.97], dofR: 11, dofK: 1 },
+        { exp: 0.96, bloom: 0.16, thr: 1.5, spread: 0.8, ca: 0, grain: 0.012, vig: 0.46, sat: 1.06, lift: [0.001, 0.0005, 0.0002], gain: [1.03, 1, 0.96], dofR: 0, dofK: 0 },
         t,
       );
     },
@@ -957,13 +960,16 @@ export function initHeroTesseract() {
 
   let w = 0;
   let h = 0;
+  let curDpr = 0;
   const fit = () => {
     const r = heroSection.getBoundingClientRect();
     const nw = Math.round(r.width);
     const nh = Math.round(r.height);
-    if (nw < 2 || nh < 2 || (nw === w && nh === h)) return;
+    const nd = getDpr();
+    if (nw < 2 || nh < 2 || (nw === w && nh === h && nd === curDpr)) return;
     w = nw;
     h = nh;
+    curDpr = nd;
     try {
       inst.resize(w, h);
     } catch (err) {
@@ -973,11 +979,13 @@ export function initHeroTesseract() {
   };
   fit();
   let rT = 0;
-  const ro = new ResizeObserver(() => {
+  const scheduleFit = () => {
     clearTimeout(rT);
-    rT = window.setTimeout(fit, 120);
-  });
+    rT = window.setTimeout(fit, 100);
+  };
+  const ro = new ResizeObserver(scheduleFit);
   ro.observe(heroSection);
+  window.addEventListener('resize', scheduleFit, { passive: true });
 
   // Strict GPU Pause whenever Hero scrolls out of view or tab is hidden!
   let visible = true;
