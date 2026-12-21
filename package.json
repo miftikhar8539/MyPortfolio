@@ -1,0 +1,15 @@
+{
+  "name": "muhammad-iftikhar-portfolio",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "description": "Muhammad Iftikhar — Editorial Shopify & Full-Stack Web Developer Portfolio",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}

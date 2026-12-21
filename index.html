@@ -1,912 +1,380 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Muhammad Iftikhar | Shopify &amp; Full-Stack Web Developer in Lahore</title>
-<meta name="description" content="Muhammad Iftikhar is a Lahore based Shopify and Full-Stack Web Developer. Custom Shopify themes, store setup, WordPress sites, custom websites, speed and SEO. 10+ live projects.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%232dd4bf' font-family='monospace' font-weight='bold' font-size='28'%3E%26lt;/%26gt;%3C/text%3E%3C/svg%3E">
-<!-- SEO: if the site address changes, update https://muhammad-iftikhar.vercel.app below and in sitemap.xml / robots.txt -->
-<link rel="canonical" href="https://muhammad-iftikhar.vercel.app/">
-<meta name="robots" content="index, follow">
-<meta name="author" content="Muhammad Iftikhar">
-<meta name="theme-color" content="#0E2A47">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Muhammad Iftikhar">
-<meta property="og:title" content="Muhammad Iftikhar | Shopify &amp; Full-Stack Web Developer">
-<meta property="og:description" content="Custom Shopify themes, store setup, WordPress and custom websites with speed and SEO. Based in Lahore, Pakistan.">
-<meta property="og:url" content="https://muhammad-iftikhar.vercel.app/">
-<meta property="og:image" content="https://muhammad-iftikhar.vercel.app/assets/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Muhammad Iftikhar | Shopify &amp; Full-Stack Web Developer">
-<meta name="twitter:description" content="Custom Shopify themes, store setup, WordPress and custom websites with speed and SEO.">
-<meta name="twitter:image" content="https://muhammad-iftikhar.vercel.app/assets/og-image.jpg">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Muhammad Iftikhar","url":"https://muhammad-iftikhar.vercel.app/","image":"https://muhammad-iftikhar.vercel.app/assets/profile.jpg","jobTitle":"Shopify & Full-Stack Web Developer","email":"mailto:muhammadiftikhar.web@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"},"knowsAbout":["Shopify","Shopify Liquid","WordPress","Web Development","React","Laravel","SEO"],"sameAs":["https://github.com/miftikhar8539"]}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#0E2A47;
-    --ink-2:#0A2038;
-    --paper:#F3F6FA;
-    --paper-2:#E7EDF4;
-    --text-dark:#16324A;
-    --text-light:#EAF2FA;
-    --muted:#5B7A99;
-    --cyan:#4FD1C5;
-    --amber:#F2A65A;
-    --line: rgba(79,209,197,0.25);
-    --line-light: rgba(22,50,74,0.12);
-    --font-display:'Space Grotesk', sans-serif;
-    --font-body:'Inter', sans-serif;
-    --font-mono:'IBM Plex Mono', monospace;
-    --nav-h:72px;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  html{scroll-behavior:smooth; scroll-padding-top:var(--nav-h);}
-  body{
-    font-family:var(--font-body);
-    background:var(--paper);
-    color:var(--text-dark);
-    line-height:1.6;
-    overflow-x:hidden;
-    -webkit-font-smoothing:antialiased;
-  }
-  img{max-width:100%; display:block;}
-  a{color:inherit;}
-  ::selection{background:var(--cyan); color:var(--ink);}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Muhammad Iftikhar | Shopify &amp; AI Accelerated Full Stack Developer</title>
+  <meta name="description" content="Muhammad Iftikhar is a Lahore based Shopify and AI Accelerated Full Stack Developer. Custom Shopify Liquid themes, Vibe Coding workflow with human verified QA, WordPress sites, custom web apps, speed and SEO." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23110e0c'/%3E%3Ccircle cx='50' cy='14' r='6' fill='%23ff5e1f'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23f4ece1' font-family='Georgia,serif' font-weight='700' font-size='26'%3EMI%3C/text%3E%3C/svg%3E" />
+  <link rel="canonical" href="https://muhammad-iftikhar.vercel.app/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Muhammad Iftikhar" />
+  <meta name="theme-color" content="#0d0b0a" />
 
-  /* ---------- layout ---------- */
-  .wrap{max-width:1280px; margin:0 auto; padding:0 clamp(20px,4vw,40px);}
-  .section{padding:clamp(72px,10vw,120px) 0;}
-  .section-light{background:var(--paper);}
-  .section-alt{background:var(--paper-2);}
-  .section-title{
-    font-family:var(--font-display);
-    font-size:clamp(38px,5.5vw,64px);
-    font-weight:700;
-    line-height:1.02;
-    color:var(--ink);
-    margin-bottom:clamp(32px,5vw,56px);
-    letter-spacing:-0.03em;
-  }
-  .sub-title{
-    font-family:var(--font-display); font-size:clamp(20px,2.4vw,26px); font-weight:700;
-    color:var(--ink); letter-spacing:-0.015em; margin:0 0 22px;
-    display:flex; align-items:baseline; gap:14px; flex-wrap:wrap;
-  }
-  .sub-title small{font-family:var(--font-mono); font-size:12px; font-weight:500; color:var(--muted); letter-spacing:0.08em; text-transform:uppercase;}
-  .reveal{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;}
-  .reveal.in{opacity:1; transform:none;}
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Muhammad Iftikhar" />
+  <meta property="og:title" content="Muhammad Iftikhar | Shopify &amp; AI Accelerated Full Stack Developer" />
+  <meta property="og:description" content="Custom Shopify Liquid themes, AI accelerated full stack web apps with human verified code, WordPress, speed & SEO. Based in Lahore, Pakistan." />
+  <meta property="og:url" content="https://muhammad-iftikhar.vercel.app/" />
+  <meta property="og:image" content="https://muhammad-iftikhar.vercel.app/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
 
-  /* ---------- buttons & icons ---------- */
-  .btn{
-    font-family:var(--font-mono); font-size:14px; font-weight:600; letter-spacing:0.04em; text-transform:uppercase;
-    padding:15px 28px; border-radius:4px; text-decoration:none; border:1px solid transparent;
-    display:inline-flex; align-items:center; gap:10px; white-space:nowrap; cursor:pointer;
-    transition:transform .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
-  }
-  .btn-primary{background:var(--cyan); color:var(--ink);}
-  .btn-primary:hover{background:var(--amber); transform:translateY(-2px);}
-  .btn-ghost{border-color:var(--cyan); color:var(--cyan); background:transparent;}
-  .btn-ghost:hover{background:rgba(79,209,197,0.1); transform:translateY(-2px);}
-  .socials{display:flex; flex-wrap:wrap; gap:10px; list-style:none;}
-  .soc{
-    width:42px; height:42px; border-radius:50%;
-    display:inline-flex; align-items:center; justify-content:center;
-    border:1px solid var(--line); color:var(--text-light);
-    transition:color .2s, border-color .2s, background .2s, transform .2s;
-  }
-  .soc:hover{color:var(--ink); background:var(--cyan); border-color:var(--cyan); transform:translateY(-2px);}
-  .soc svg, .info-ico svg{width:19px; height:19px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round;}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Muhammad Iftikhar | Shopify &amp; AI Accelerated Full Stack Developer" />
+  <meta name="twitter:description" content="Custom Shopify Liquid themes, AI accelerated full stack web apps with human verified code, speed and SEO." />
+  <meta name="twitter:image" content="https://muhammad-iftikhar.vercel.app/assets/og-image.jpg" />
 
-  /* ---------- nav ---------- */
-  header{
-    position:fixed; top:0; left:0; right:0; z-index:100;
-    background:rgba(14,42,71,0.88);
-    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
-    border-bottom:1px solid var(--line);
-  }
-  nav{
-    max-width:1280px; margin:0 auto; height:var(--nav-h);
-    padding:0 clamp(20px,4vw,40px);
-    display:flex; align-items:center; justify-content:space-between; gap:24px;
-  }
-  .logo{font-family:var(--font-mono); font-weight:600; color:var(--text-light); font-size:15px; letter-spacing:0.05em; text-decoration:none; line-height:1.2;}
-  .logo span{color:var(--cyan);}
-  .logo small{display:block; font-size:10.5px; font-weight:500; letter-spacing:0.18em; color:rgba(234,242,250,0.55);}
-  .nav-links{display:flex; gap:32px; list-style:none; margin-left:auto;}
-  .nav-links a{
-    font-family:var(--font-mono); font-size:13px; letter-spacing:0.08em; text-transform:uppercase;
-    color:var(--text-light); text-decoration:none; opacity:0.75; transition:opacity .2s, color .2s;
-  }
-  .nav-links a:hover{opacity:1; color:var(--cyan);}
-  .nav-cta{
-    font-family:var(--font-mono); font-size:13px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase;
-    color:var(--ink); background:var(--cyan); padding:10px 20px; border-radius:4px;
-    text-decoration:none; white-space:nowrap; transition:transform .2s, background .2s;
-  }
-  .nav-cta:hover{background:var(--amber); transform:translateY(-1px);}
-  .nav-toggle{display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:6px;}
-  .nav-toggle span{width:22px; height:2px; background:var(--text-light); border-radius:2px; transition:transform .25s ease, opacity .25s ease;}
-  .nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
-  .nav-toggle.open span:nth-child(2){opacity:0;}
-  .nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
-  .nav-links-mobile{
-    display:none; list-style:none; flex-direction:column; max-height:0; overflow:hidden;
-    background:rgba(14,42,71,0.98); transition:max-height .3s ease;
-  }
-  .nav-links-mobile.open{max-height:420px;}
-  .nav-links-mobile li{border-top:1px solid var(--line);}
-  .nav-links-mobile a{
-    display:block; padding:14px 24px; font-family:var(--font-mono); font-size:14px; letter-spacing:0.06em; text-transform:uppercase;
-    color:var(--text-light); text-decoration:none; opacity:0.85;
-  }
-  .nav-links-mobile a:hover{opacity:1; color:var(--cyan);}
-  .nav-links-mobile .nav-cta{display:inline-block; margin:12px 24px 16px; opacity:1; color:var(--ink);}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Muhammad Iftikhar","url":"https://muhammad-iftikhar.vercel.app/","jobTitle":"Shopify & AI Accelerated Full Stack Developer","email":"mailto:muhammadiftikhar.web@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"},"knowsAbout":["Shopify","Shopify Liquid","WordPress","JavaScript","React","PHP","Laravel","Python","MySQL","SQLite","Technical SEO"],"sameAs":["https://github.com/miftikhar8539"]}
+  </script>
 
-  /* ---------- hero ---------- */
-  .hero{
-    position:relative; min-height:100vh; min-height:100svh;
-    background:var(--ink); color:var(--text-light);
-    display:flex; align-items:center; overflow:hidden;
-    padding:calc(var(--nav-h) + 48px) 0 64px;
-  }
-  #net-canvas{position:absolute; inset:0; width:100%; height:100%; opacity:0.5;}
-  .hero-inner{
-    position:relative; z-index:2; width:100%;
-    display:grid; grid-template-columns:1.15fr 0.85fr; gap:clamp(32px,5vw,64px); align-items:center;
-  }
-  .hero-badge{
-    display:inline-flex; align-items:center; gap:10px;
-    font-family:var(--font-mono); font-size:12.5px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase;
-    color:var(--cyan); border:1px solid var(--line); background:rgba(79,209,197,0.06);
-    padding:8px 14px; border-radius:40px; margin-bottom:26px;
-  }
-  .hero-badge .dot{width:8px; height:8px; border-radius:50%; background:var(--cyan); animation:pulse-dot 2s infinite;}
-  @keyframes pulse-dot{
-    0%{box-shadow:0 0 0 0 rgba(79,209,197,0.5);}
-    70%{box-shadow:0 0 0 10px rgba(79,209,197,0);}
-    100%{box-shadow:0 0 0 0 rgba(79,209,197,0);}
-  }
-  .hero h1{
-    font-family:var(--font-display); font-weight:700;
-    font-size:clamp(48px,8vw,104px); line-height:0.95; letter-spacing:-0.035em;
-    margin-bottom:18px;
-  }
-  .hero h1 .accent{color:var(--cyan);}
-  .hero-role{
-    font-family:var(--font-display); font-weight:700;
-    font-size:clamp(22px,2.8vw,34px); line-height:1.15; letter-spacing:-0.015em;
-    color:var(--amber); margin-bottom:18px;
-  }
-  .hero .lead{font-size:clamp(16px,1.4vw,18px); color:rgba(234,242,250,0.75); max-width:540px; margin-bottom:32px;}
-  .hero-ctas{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:30px;}
-  .follow{display:flex; align-items:center; gap:14px; flex-wrap:wrap;}
-  .follow-label{font-family:var(--font-mono); font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:rgba(234,242,250,0.55);}
-
-  .hero-visual{position:relative; justify-self:center; width:min(100%,420px);}
-  .hero-photo{position:relative; width:clamp(200px,24vw,300px); aspect-ratio:1; margin:0 auto;}
-  .hero-photo img{
-    width:100%; height:100%; object-fit:cover; border-radius:50%;
-    border:2px solid var(--cyan); position:relative; z-index:2;
-  }
-  .hero-photo::before{
-    content:""; position:absolute; inset:-16px; border-radius:50%;
-    border:1px dashed var(--line); animation:spin 24s linear infinite;
-  }
-  @keyframes spin{to{transform:rotate(360deg);}}
-  .stats{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:40px;}
-  .stat{
-    background:rgba(10,32,56,0.75); border:1px solid var(--line); border-radius:8px;
-    padding:18px 18px 16px; backdrop-filter:blur(6px);
-  }
-  .stat b{display:block; font-family:var(--font-display); font-size:clamp(30px,3.4vw,40px); font-weight:700; color:var(--cyan); line-height:1;}
-  .stat span{display:block; margin-top:8px; font-family:var(--font-mono); font-size:11.5px; letter-spacing:0.12em; text-transform:uppercase; color:rgba(234,242,250,0.7);}
-  .hero-chips{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-top:16px;}
-  .hero-chips span{
-    font-family:var(--font-mono); font-size:11.5px; letter-spacing:0.08em; text-transform:uppercase;
-    color:rgba(234,242,250,0.75); border:1px solid var(--line); padding:6px 11px; border-radius:3px;
-  }
-
-  /* ---------- marquee ---------- */
-  .marquee{background:var(--cyan); color:var(--ink); overflow:hidden; border-block:1px solid var(--ink-2);}
-  .marquee-track{display:flex; width:max-content; animation:marquee 32s linear infinite;}
-  .marquee:hover .marquee-track{animation-play-state:paused;}
-  .marquee-group{display:flex; flex-shrink:0;}
-  .marquee-group span{
-    font-family:var(--font-display); font-weight:700; font-size:clamp(15px,1.6vw,19px);
-    letter-spacing:0.06em; text-transform:uppercase; white-space:nowrap; padding:18px 0;
-  }
-  .marquee-group span::after{content:"•"; margin:0 28px; color:var(--ink-2); opacity:0.55;}
-  @keyframes marquee{to{transform:translateX(-50%);}}
-
-  /* ---------- projects ---------- */
-  .projects-grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px; margin-bottom:64px;}
-  .project-card{
-    background:var(--ink); border-radius:8px; overflow:hidden; border:1px solid transparent;
-    transition:transform .3s ease, border-color .3s ease; position:relative;
-    display:flex; flex-direction:column;
-  }
-  .project-card:hover{transform:translateY(-6px); border-color:var(--cyan);}
-  .card-bar{display:flex; gap:6px; padding:12px 14px; border-bottom:1px solid rgba(255,255,255,0.08);}
-  .card-bar span{width:9px; height:9px; border-radius:50%; background:rgba(255,255,255,0.15);}
-  .card-bar span:nth-child(1){background:var(--amber);}
-  .card-bar span:nth-child(2){background:var(--cyan);}
-  .card-thumb{
-    position:relative; aspect-ratio:16/10; overflow:hidden;
-    background:linear-gradient(135deg, var(--ink-2), #123a5e);
-    display:flex; align-items:center; justify-content:center;
-  }
-  .card-thumb .ph{font-family:var(--font-display); font-weight:700; font-size:20px; color:var(--cyan); text-align:center; padding:0 16px;}
-  .card-thumb img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:top center; transition:transform 1.2s ease;}
-  .project-card:hover .card-thumb img{transform:scale(1.05);}
-  .card-body{padding:20px 20px 22px; display:flex; flex-direction:column; flex:1;}
-  .collab{
-    display:inline-block; align-self:flex-start;
-    font-family:var(--font-mono); font-size:10.5px; letter-spacing:0.06em; text-transform:uppercase;
-    color:var(--ink); background:var(--amber); padding:4px 9px; border-radius:3px; margin-bottom:12px; font-weight:600;
-  }
-  .card-body h4{font-family:var(--font-display); font-size:20px; font-weight:700; line-height:1.25; color:var(--text-light); margin-bottom:10px;}
-  .card-body p{color:rgba(234,242,250,0.68); font-size:14px; margin-bottom:16px;}
-  .tag-row{display:flex; flex-wrap:wrap; gap:7px; margin-bottom:18px;}
-  .tag-row span{font-family:var(--font-mono); font-size:11px; color:var(--cyan); border:1px solid var(--line); padding:3px 9px; border-radius:20px;}
-  .card-actions{display:flex; gap:10px; flex-wrap:wrap; margin-top:auto;}
-  .card-btn{
-    font-family:var(--font-mono); font-size:12.5px; font-weight:600; padding:9px 14px; border-radius:3px; text-decoration:none;
-    background:var(--cyan); color:var(--ink); transition:background .2s, transform .2s;
-  }
-  .card-btn:hover{background:var(--amber); transform:translateY(-2px);}
-  .card-btn.ghost{background:transparent; color:var(--text-light); border:1px solid var(--line);}
-  .card-btn.ghost:hover{border-color:var(--cyan); color:var(--cyan);}
-  .more-row{display:flex; flex-wrap:wrap; gap:10px; align-items:center;}
-  .more-row .label{font-family:var(--font-mono); font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em; margin-right:6px;}
-  .more-row a{
-    font-family:var(--font-mono); font-size:12.5px; color:var(--text-dark); text-decoration:none;
-    background:var(--paper-2); border:1px solid var(--line-light); padding:7px 12px; border-radius:4px; transition:border-color .2s;
-  }
-  .more-row a:hover{border-color:var(--cyan);}
-
-  /* ---------- about ---------- */
-  .about-grid{display:grid; grid-template-columns:1.05fr 0.95fr; gap:clamp(32px,5vw,64px); align-items:center;}
-  .about-lead{font-family:var(--font-display); font-size:clamp(21px,2.2vw,27px); font-weight:600; color:var(--ink); line-height:1.4; letter-spacing:-0.01em; margin-bottom:22px;}
-  .about-text p{color:var(--muted); font-size:16.5px; margin-bottom:16px;}
-  .about-text p strong{color:var(--text-dark); font-weight:600;}
-  .terminal{
-    background:var(--ink); border-radius:10px; overflow:hidden; border:1px solid var(--line);
-    box-shadow:0 24px 60px rgba(14,42,71,0.22); font-family:var(--font-mono); font-size:14px;
-  }
-  .terminal-bar{display:flex; align-items:center; gap:7px; padding:12px 16px; background:var(--ink-2); border-bottom:1px solid rgba(255,255,255,0.06);}
-  .terminal-bar i{width:10px; height:10px; border-radius:50%; background:rgba(255,255,255,0.18);}
-  .terminal-bar i:nth-child(1){background:#F2A65A;} .terminal-bar i:nth-child(2){background:#4FD1C5;}
-  .terminal-bar span{margin-left:10px; font-size:12px; color:rgba(234,242,250,0.5);}
-  .terminal pre{padding:22px 22px 26px; color:rgba(234,242,250,0.85); line-height:1.75; white-space:pre-wrap; font-family:inherit;}
-  .t-p{color:var(--cyan);} .t-k{color:#8FB8DE;} .t-s{color:var(--amber);}
-  .t-cursor{display:inline-block; width:9px; height:17px; background:var(--cyan); vertical-align:middle; animation:blink 1s step-end infinite;}
-  @keyframes blink{50%{opacity:0;}}
-
-  /* ---------- skills ---------- */
-  .skills-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
-  .skill-module{
-    background:var(--paper); border:1px solid var(--line-light); border-radius:8px; padding:26px 24px;
-    transition:border-color .25s, transform .25s;
-  }
-  .section-light .skill-module{background:#fff;}
-  .skill-module:hover{border-color:var(--cyan); transform:translateY(-4px);}
-  .skill-module h4{font-family:var(--font-display); font-size:21px; font-weight:700; color:var(--ink); margin-bottom:16px;}
-  .chip-row{display:flex; flex-wrap:wrap; gap:8px;}
-  .chip{font-family:var(--font-mono); font-size:12.5px; background:var(--paper-2); color:var(--text-dark); padding:6px 11px; border-radius:3px; border:1px solid var(--line-light);}
-
-  /* ---------- services ---------- */
-  .services-grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px;}
-  .service-card{
-    background:#fff; border:1px solid var(--line-light); border-radius:8px; padding:28px 24px 30px;
-    position:relative; overflow:hidden; transition:transform .3s, border-color .3s, box-shadow .3s;
-  }
-  .service-card::after{content:""; position:absolute; left:0; bottom:0; height:3px; width:0; background:var(--cyan); transition:width .35s ease;}
-  .service-card:hover{transform:translateY(-6px); border-color:var(--cyan); box-shadow:0 18px 40px rgba(14,42,71,0.1);}
-  .service-card:hover::after{width:100%;}
-  .service-num{display:block; font-family:var(--font-display); font-size:44px; font-weight:700; line-height:1; color:var(--cyan); margin-bottom:22px; letter-spacing:-0.03em;}
-  .service-card h3{font-family:var(--font-display); font-size:20px; font-weight:700; color:var(--ink); line-height:1.25; margin-bottom:12px;}
-  .service-card p{color:var(--muted); font-size:14.5px;}
-
-  /* ---------- contact ---------- */
-  .contact-section{background:var(--ink); color:var(--text-light);}
-  .contact-section .section-title{color:var(--text-light); margin-bottom:14px;}
-  .contact-sub{font-family:var(--font-display); font-size:clamp(19px,2vw,24px); color:var(--cyan); font-weight:500; margin-bottom:clamp(32px,5vw,52px);}
-  .contact-grid{display:grid; grid-template-columns:0.85fr 1.15fr; gap:clamp(32px,5vw,64px); align-items:start;}
-  .contact-info p{color:rgba(234,242,250,0.72); margin-bottom:28px; max-width:420px;}
-  .info-list{list-style:none; display:grid; gap:18px; margin-bottom:34px;}
-  .info-list li{display:flex; align-items:center; gap:14px;}
-  .info-ico{width:46px; height:46px; flex-shrink:0; border-radius:8px; display:inline-flex; align-items:center; justify-content:center; background:rgba(79,209,197,0.1); color:var(--cyan); border:1px solid var(--line);}
-  .info-list small{display:block; font-family:var(--font-mono); font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:rgba(234,242,250,0.5);}
-  .info-list a, .info-list b{color:var(--text-light); text-decoration:none; font-weight:500; font-size:16px; word-break:break-word;}
-  .info-list a:hover{color:var(--cyan);}
-  .contact-form{background:rgba(10,32,56,0.7); border:1px solid var(--line); border-radius:10px; padding:clamp(22px,3vw,34px);}
-  .form-row{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
-  .field{display:flex; flex-direction:column; gap:7px; margin-bottom:16px;}
-  .field label{font-family:var(--font-mono); font-size:11.5px; letter-spacing:0.12em; text-transform:uppercase; color:rgba(234,242,250,0.65);}
-  .field input, .field select, .field textarea{
-    font:inherit; font-size:15px; color:var(--text-light); background:var(--ink-2);
-    border:1px solid rgba(234,242,250,0.14); border-radius:6px; padding:13px 14px; width:100%;
-    transition:border-color .2s, box-shadow .2s;
-  }
-  .field select{appearance:none; -webkit-appearance:none; cursor:pointer;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%234FD1C5' stroke-width='1.8'/%3E%3C/svg%3E");
-    background-repeat:no-repeat; background-position:right 14px center; padding-right:38px;}
-  .field select option{background:var(--ink-2); color:var(--text-light);}
-  .field textarea{min-height:140px; resize:vertical;}
-  .field input:focus, .field select:focus, .field textarea:focus{outline:none; border-color:var(--cyan); box-shadow:0 0 0 3px rgba(79,209,197,0.18);}
-  .contact-form .btn{width:100%; justify-content:center; border:none;}
-  .contact-form .btn[disabled]{opacity:0.6; cursor:wait;}
-  .form-status{margin-top:14px; font-size:14px; min-height:22px;}
-  .form-status.ok{color:var(--cyan);} .form-status.err{color:var(--amber);}
-  .hp{position:absolute; left:-9999px;}
-
-  footer{background:var(--ink-2); color:rgba(234,242,250,0.55); padding:30px 0;}
-  .footer-inner{display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap;}
-  footer p{font-family:var(--font-mono); font-size:12.5px;}
-  footer .soc{width:38px; height:38px;}
-
-  /* ---------- responsive ---------- */
-  @media(max-width:1100px){
-    .projects-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
-    .services-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
-  }
-  @media(max-width:960px){
-    .nav-links, .nav-cta-desktop{display:none;}
-    .nav-toggle{display:flex;}
-    .nav-links-mobile{display:flex;}
-    .hero-inner{grid-template-columns:1fr;}
-    .hero-visual{justify-self:start; width:100%; max-width:460px;}
-    .hero-photo{margin:0;}
-    .hero-chips{justify-content:flex-start;}
-    .projects-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
-    .about-grid, .contact-grid{grid-template-columns:1fr;}
-    .skills-grid{grid-template-columns:repeat(2,1fr);}
-  }
-  @media(max-width:600px){
-    .projects-grid, .services-grid, .skills-grid{grid-template-columns:1fr;}
-    .form-row{grid-template-columns:1fr; gap:0;}
-    .hero-ctas .btn{flex:1 1 auto; justify-content:center;}
-    .footer-inner{flex-direction:column; text-align:center;}
-    .hero-badge{font-size:10.5px; letter-spacing:0.06em; padding:7px 12px;}
-    .stat{padding:16px 14px 14px;}
-    .stat span{font-size:10.5px; letter-spacing:0.05em;}
-  }
-  @media (prefers-reduced-motion: reduce){
-    *{animation:none !important; transition:none !important;}
-    html{scroll-behavior:auto;}
-  }
-</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,700;0,6..96,800;1,6..96,400;1,6..96,600&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
 </head>
 <body>
+  <!-- Scroll reading progress hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-<header>
-  <nav>
-    <a class="logo" href="#top">MUHAMMAD<span>.IFTIKHAR</span><small>SHOPIFY DEVELOPER</small></a>
-    <ul class="nav-links">
-      <li><a href="#projects">Work</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <a class="nav-cta nav-cta-desktop" href="#contact">Hire Me</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-  <ul class="nav-links-mobile" id="navMobile">
-    <li><a href="#projects">Work</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#services">Services</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a class="nav-cta" href="#contact">Hire Me</a></li>
-  </ul>
-</header>
+  <!-- Step 4: Forged Molten Sword Hover Cursor + Flying Bhatti Spark Canvas (desktop fine pointer only) -->
+  <canvas class="spark-canvas" id="sparkCanvas" aria-hidden="true"></canvas>
+  <div class="sword-cursor" id="swordCursor" aria-hidden="true"></div>
 
-<section class="hero" id="top">
-  <canvas id="net-canvas"></canvas>
-  <div class="wrap hero-inner">
-    <div>
-      <div class="hero-badge"><span class="dot"></span>Available for Web &amp; Shopify Projects</div>
-      <h1>Muhammad<br><span class="accent">Iftikhar.</span></h1>
-      <p class="hero-role">Shopify &amp; Full-Stack Web Developer</p>
-      <p class="lead">I build fast, conversion focused Shopify stores, WordPress sites and custom web applications that turn visitors into customers.</p>
-      <div class="hero-ctas">
-        <a class="btn btn-primary" href="#projects">View My Work</a>
-        <a class="btn btn-ghost" href="#contact">Hire Me</a>
-      </div>
-      <div class="follow">
-        <span class="follow-label">Follow</span>
-        <ul class="socials">
-          <!-- GitHub profile -->
-          <li><a class="soc" data-icon="github" href="https://github.com/miftikhar8539" aria-label="GitHub"></a></li>
-          <!-- Add LinkedIn URL here -->
-          <li><a class="soc" data-icon="linkedin" href="#" aria-label="LinkedIn"></a></li>
-          <!-- WhatsApp (update number here if it changes) -->
-          <li><a class="soc" data-icon="whatsapp" href="https://wa.me/923467008539" aria-label="WhatsApp"></a></li>
-          <!-- Add Instagram URL here -->
-          <li><a class="soc" data-icon="instagram" href="#" aria-label="Instagram"></a></li>
-          <!-- Add Facebook URL here -->
-          <li><a class="soc" data-icon="facebook" href="#" aria-label="Facebook"></a></li>
-          <!-- Add TikTok URL here -->
-          <li><a class="soc" data-icon="tiktok" href="#" aria-label="TikTok"></a></li>
+  <!-- Signature GPU accelerated 2 Birds layer (pointer events none, never blocks UI) -->
+  <div class="birds-layer" id="birdsLayer" aria-hidden="true"></div>
+
+  <!-- Desktop cursor following floating project preview -->
+  <div class="work-float-preview" id="workFloatPreview" aria-hidden="true">
+    <div class="float-bar">
+      <span class="float-dot"></span>
+      <span class="float-domain" id="floatDomain"></span>
+      <span class="float-idx" id="floatIdx"></span>
+    </div>
+    <div class="float-stage" id="floatStage"></div>
+  </div>
+
+  <!-- Shared hidden SVG filter for Ramotion-inspired Venom liquid symbiote buttons -->
+  <svg class="venom-svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="venom-goo" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="blur" />
+        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9" result="goo" />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- Fast, punchy Obsidian Forge entrance curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-mark">Muhammad Iftikhar</div>
+      <div class="preloader-meta">AI FIRST WORKFLOW · HUMAN VERIFIED CODE</div>
+      <div class="preloader-bar"><i></i></div>
+    </div>
+  </div>
+
+  <div class="site-shell" id="siteShell">
+    <header class="site-header nav-forge" id="siteHeader">
+      <nav class="nav-wrap" aria-label="Primary Navigation">
+        <a class="brand" href="#top">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-text">
+            <strong>Muhammad Iftikhar</strong>
+            <small>SHOPIFY &amp; FULL STACK</small>
+          </span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#capabilities">Workflow &amp; Skills</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-      </div>
-    </div>
-    <div class="hero-visual">
-      <div class="hero-photo">
-      <img src="assets/profile.jpg" alt="Muhammad Iftikhar, Shopify and Full-Stack Web Developer" width="600" height="600" fetchpriority="high" decoding="async">
-      </div>
-      <div class="stats">
-        <div class="stat"><b>1+</b><span>Year Experience</span></div>
-        <div class="stat"><b>10+</b><span>Live Projects</span></div>
-      </div>
-      <div class="hero-chips"><span>Shopify</span><span>Liquid</span><span>WordPress</span><span>React</span><span>Laravel</span><span>SEO</span></div>
-    </div>
-  </div>
-</section>
 
-<div class="marquee" aria-label="Custom Shopify Themes, Shopify Development, Custom Websites, E-commerce Solutions, Speed and SEO">
-  <div class="marquee-track" aria-hidden="true">
-    <div class="marquee-group"><span>Custom Shopify Themes</span><span>Shopify Development</span><span>Custom Websites</span><span>E-commerce Solutions</span><span>Speed &amp; SEO</span></div>
-    <div class="marquee-group"><span>Custom Shopify Themes</span><span>Shopify Development</span><span>Custom Websites</span><span>E-commerce Solutions</span><span>Speed &amp; SEO</span></div>
-  </div>
-</div>
+        <div class="nav-actions">
+          <a class="btn-nav-cta magnetic" href="#contact">
+            <span class="cta-dot" aria-hidden="true"></span>
+            <span class="lbl-full">Start a Project</span>
+            <span class="lbl-short">Hire Me</span>
+          </a>
+          <button class="nav-burger" id="navBurger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+            <span></span><span></span>
+          </button>
+        </div>
+      </nav>
 
-<section class="section section-light" id="projects">
-  <div class="wrap">
-    <h2 class="section-title reveal">Selected Work</h2>
-
-    <h3 class="sub-title reveal">Client Projects <small>In collaboration with Crewbizz</small></h3>
-    <div class="projects-grid">
-
-      <div class="project-card reveal">
-        <div class="card-bar"><span></span><span></span><span></span></div>
-        <div class="card-thumb"><span class="ph">pandionsolutions.com</span><img src="assets/shots/pandion.jpg" alt="Pandion Solutions homepage" loading="lazy" onerror="this.remove()"></div>
-        <div class="card-body">
-          <span class="collab">In collaboration with Crewbizz</span>
-          <h4>Pandion Solutions</h4>
-          <p>Agency website for a Lahore based Amazon design and e-commerce growth studio, presenting listing design, A+ content, Shopify builds and ad services.</p>
-          <div class="tag-row"><span>Vite</span><span>JavaScript</span><span>Responsive UI</span></div>
-          <div class="card-actions"><a class="card-btn" href="https://pandionsolutions.com/" target="_blank" rel="noopener">Live Site</a></div>
+      <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+        <div class="mobile-drawer-inner">
+          <a href="#work">Selected Work <span>10</span></a>
+          <a href="#capabilities">Workflow &amp; Skills <span>04</span></a>
+          <a href="#about">About &amp; Impact <span>PK / EU / US</span></a>
+          <a href="#contact">Contact &amp; Inquiry <span>24H</span></a>
         </div>
       </div>
+    </header>
 
-      <div class="project-card reveal">
-        <div class="card-bar"><span></span><span></span><span></span></div>
-        <div class="card-thumb"><span class="ph">crewbizz.com</span><img src="assets/shots/crewbizz.jpg" alt="Crewbizz homepage" loading="lazy" onerror="this.remove()"></div>
-        <div class="card-body">
-          <span class="collab">In collaboration with Crewbizz</span>
-          <h4>Crewbizz</h4>
-          <p>Lead focused website for an Amazon listing design agency serving US brands, with clear service packages and a free listing teardown offer.</p>
-          <div class="tag-row"><span>PHP</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
-          <div class="card-actions"><a class="card-btn" href="https://crewbizz.com/" target="_blank" rel="noopener">Live Site</a></div>
-        </div>
-      </div>
+    <main id="top">
+      <!-- CHAPTER 1: OBSIDIAN FORGE HERO + EXACT #5 TESSERACT WEBGL + 2 BIRDS -->
+      <section class="hero chapter-forge" id="heroSection" data-theme="forge">
+        <canvas class="hero-tesseract-canvas" id="heroTesseractCanvas" aria-hidden="true"></canvas>
+        <div class="hero-vignette" aria-hidden="true"></div>
 
-      <div class="project-card reveal">
-        <div class="card-bar"><span></span><span></span><span></span></div>
-        <div class="card-thumb"><span class="ph">kiranapparel.com</span><img src="assets/shots/kiran.jpg" alt="Kiran Apparel homepage" loading="lazy" onerror="this.remove()"></div>
-        <div class="card-body">
-          <span class="collab">In collaboration with Crewbizz</span>
-          <h4>Kiran Apparel</h4>
-          <p>Luxury womenswear store for a Lahore label selling kaftans, co-ords and suits, with collection based browsing and cash on delivery checkout.</p>
-          <div class="tag-row"><span>Shopify</span><span>Liquid</span><span>CSS3</span><span>JavaScript</span></div>
-          <div class="card-actions"><a class="card-btn" href="https://kiranapparel.com/" target="_blank" rel="noopener">Live Site</a></div>
-        </div>
-      </div>
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow hero-stagger">
+              <span class="eyebrow-dot"></span>
+              <span>AI First Workflow · Human Verified Code</span>
+            </div>
 
-      <div class="project-card reveal">
-        <div class="card-bar"><span></span><span></span><span></span></div>
-        <div class="card-thumb"><span class="ph">groundingforce.com</span><img src="assets/shots/grounding.jpg" alt="Grounding Force homepage" loading="lazy" onerror="this.remove()"></div>
-        <div class="card-body">
-          <span class="collab">In collaboration with Crewbizz</span>
-          <h4>Grounding Force</h4>
-          <p>Wellness store for grounding sheets, pillow cases and mats, built around product benefits, customer reviews and a risk free trial offer.</p>
-          <div class="tag-row"><span>Shopify</span><span>Liquid</span><span>CSS3</span><span>JavaScript</span></div>
-          <div class="card-actions"><a class="card-btn" href="https://groundingforce.com/" target="_blank" rel="noopener">Live Site</a></div>
-        </div>
-      </div>
+            <h1 class="hero-title hero-stagger" id="heroName" title="Hover or tap to let the birds fly">
+              <span class="line"><span class="perch-hook" id="perchA">M</span>uham<span class="perch-hook" id="perchB">m</span>ad</span>
+              <span class="line line-second">Iftikhar</span>
+            </h1>
 
-      <div class="project-card reveal">
-        <div class="card-bar"><span></span><span></span><span></span></div>
-        <div class="card-thumb"><span class="ph">studioavele.com</span><img src="assets/shots/avele.jpg" alt="Studio Avele homepage" loading="lazy" onerror="this.remove()"></div>
-        <div class="card-body">
-          <span class="collab">In collaboration with Crewbizz</span>
-          <h4>Studio Avele</h4>
-          <p>Fashion and swimwear store with a full screen editorial hero, minimal navigation and clean collection browsing.</p>
-          <div class="tag-row"><span>Shopify</span><span>Liquid</span><span>CSS3</span><span>JavaScript</span></div>
-          <div class="card-actions"><a class="card-btn" href="https://studioavele.com/" target="_blank" rel="noopener">Live Site</a></div>
-        </div>
-      </div>
+            <p class="hero-role hero-stagger">Shopify &amp; AI Accelerated Full Stack Developer</p>
 
-      <div class="project-card reveal">
-        <div class="card-bar"><span></span><span></span><span></span></div>
-        <div class="card-thumb"><span class="ph">hijabaya.nl</span><img src="assets/shots/hijabaya.jpg" alt="Hijabaya homepage" loading="lazy" onerror="this.remove()"></div>
-        <div class="card-body">
-          <span class="collab">In collaboration with Crewbizz</span>
-          <h4>Hijabaya</h4>
-          <p>Modest fashion store in the Netherlands for abayas and hijabs, with an elegant editorial layout and collection pages.</p>
-          <div class="tag-row"><span>Shopify</span><span>Liquid</span><span>CSS3</span><span>JavaScript</span></div>
-          <div class="card-actions"><a class="card-btn" href="https://www.hijabaya.nl/" target="_blank" rel="noopener">Live Site</a></div>
-        </div>
-      </div>
+            <p class="hero-lead hero-stagger">
+              I combine <em>Vibe Coding</em> and AI assisted engineering with hands on debugging, modular Shopify Liquid customization, layout and schema review, and production QA to ship fast, reliable stores and web apps without the fragile bloat of blind AI outputs.
+            </p>
 
-      <div class="project-card reveal">
-        <div class="card-bar"><span></span><span></span><span></span></div>
-        <div class="card-thumb"><span class="ph">jwsteelcrafts.com</span><img src="assets/shots/jwsteel.jpg" alt="JW Steel Crafts homepage" loading="lazy" onerror="this.remove()"></div>
-        <div class="card-body">
-          <span class="collab">In collaboration with Crewbizz</span>
-          <h4>JW Steel Crafts</h4>
-          <p>Store for handcrafted knives, axes and medieval replicas, with mega menu navigation, bulk orders and a newsletter signup.</p>
-          <div class="tag-row"><span>Shopify</span><span>Liquid</span><span>CSS3</span><span>JavaScript</span></div>
-          <div class="card-actions"><a class="card-btn" href="https://www.jwsteelcrafts.com/" target="_blank" rel="noopener">Live Site</a></div>
-        </div>
-      </div>
+            <div class="hero-ctas hero-stagger">
+              <a class="btn btn-forge magnetic" href="#work" data-cursor="WORK">
+                <span>Explore Selected Work</span>
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="btn btn-ivory magnetic" href="#contact" data-cursor="HIRE">
+                <span>Start a Project</span>
+              </a>
+            </div>
 
-      <div class="project-card reveal">
-        <div class="card-bar"><span></span><span></span><span></span></div>
-        <div class="card-thumb"><span class="ph">alimurtaza.art</span><img src="assets/shots/alimurtaza.jpg" alt="Ali Murtaza portfolio homepage" loading="lazy" onerror="this.remove()"></div>
-        <div class="card-body">
-          <span class="collab">In collaboration with Crewbizz</span>
-          <h4>Ali Murtaza Art</h4>
-          <p>Personal portfolio website with a project showcase, clean layout and smooth GSAP powered animations.</p>
-          <div class="tag-row"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GSAP</span></div>
-          <div class="card-actions"><a class="card-btn" href="https://alimurtaza.art/" target="_blank" rel="noopener">Live Site</a></div>
-        </div>
-      </div>
-
-    </div>
-
-    <h3 class="sub-title reveal">Personal Projects</h3>
-    <div class="projects-grid">
-
-      <div class="project-card reveal">
-        <div class="card-bar"><span></span><span></span><span></span></div>
-        <div class="card-thumb"><span class="ph">Hirelens</span></div>
-        <div class="card-body">
-          <h4>Hirelens</h4>
-          <p>AI based resume screening and mock interview platform. It screens resumes, scores and matches candidates to jobs, and runs AI mock interviews, with separate candidate and HR workflows.</p>
-          <div class="tag-row"><span>React</span><span>TypeScript</span><span>Python</span><span>SQLite</span><span>Docker</span></div>
-          <div class="card-actions">
-            <a class="card-btn" id="hirelens-live" href="https://ai-resume-screening-lilac.vercel.app/" target="_blank" rel="noopener">Live Site</a>
+            <div class="hero-foot-strip hero-stagger">
+              <div class="hero-metrics-inline">
+                <div><strong>1+</strong><span>Year Experience</span></div>
+                <div><strong>10+</strong><span>Live Launches</span></div>
+                <div><strong>03</strong><span>Markets · PK / EU / US</span></div>
+              </div>
+              <div class="social-pills">
+                <a class="social-pill" href="https://github.com/miftikhar8539" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a class="social-pill" href="https://wa.me/923467008539" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+                <a class="social-pill" href="mailto:muhammadiftikhar.web@gmail.com">Email ↗</a>
+              </div>
+            </div>
           </div>
         </div>
+
+        <a class="scroll-cue" href="#work" aria-label="Scroll to selected work">
+          <span>Scroll edition</span>
+          <i aria-hidden="true"></i>
+        </a>
+      </section>
+
+      <!-- CHAPTER 2: WARM TACTILE PAPER — DUAL KINETIC MARQUEE + EDITORIAL WORK INDEX -->
+      <div class="chapter-paper chapter-paper-work" data-theme="paper">
+        <section class="dual-marquee" aria-label="Capabilities and Shipped Brands Ticker">
+          <div class="marquee-band marquee-band-paper">
+            <div class="marquee-track marquee-track-left" id="marqueeTrackLeft" aria-hidden="true"></div>
+          </div>
+          <div class="marquee-band marquee-band-ember">
+            <div class="marquee-track marquee-track-right" id="marqueeTrackRight" aria-hidden="true"></div>
+          </div>
+        </section>
+
+        <section class="section section-work" id="work">
+          <div class="wrap">
+            <div class="section-head reveal">
+              <div>
+                <span class="sec-kicker">EDITION 01 · SELECTED WORK INDEX</span>
+                <h2 class="sec-title">Live Projects</h2>
+              </div>
+              <p class="sec-desc">
+                Production Shopify stores, agency websites built in collaboration with Crewbizz, and full stack personal applications. Hover to preview on desktop or tap any row to inspect.
+              </p>
+            </div>
+
+            <div class="filter-bar reveal" id="filterBar" role="tablist" aria-label="Filter projects by category"></div>
+
+            <div class="work-index" id="workIndex"></div>
+
+            <div class="github-band reveal">
+              <div class="github-band-head">
+                <span class="sec-kicker sec-kicker-ink">ARCHIVE · MORE ON GITHUB</span>
+                <p>Additional engineering builds, database systems, and C++ repositories.</p>
+              </div>
+              <div class="github-links" id="moreGithub"></div>
+            </div>
+          </div>
+        </section>
       </div>
 
-      <div class="project-card reveal">
-        <div class="card-bar"><span></span><span></span><span></span></div>
-        <div class="card-thumb"><span class="ph">EventHub</span></div>
-        <div class="card-body">
-          <h4>EventHub</h4>
-          <p>Full stack event management and booking platform for listing events, managing details and handling bookings in one place.</p>
-          <div class="tag-row"><span>Laravel</span><span>PHP</span><span>MySQL</span><span>Blade</span></div>
-          <div class="card-actions"><a class="card-btn ghost" href="https://github.com/miftikhar8539/EventHub" target="_blank" rel="noopener">GitHub</a></div>
+      <!-- CHAPTER 3: OBSIDIAN FORGE — AI NATIVE WORKFLOW + CURATED SKILLS & SERVICES -->
+      <section class="section chapter-forge chapter-skills" id="capabilities" data-theme="forge">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <span class="sec-kicker">EDITION 02 · VIBE CODING &amp; ENGINEERING DISCIPLINE</span>
+              <h2 class="sec-title">How I Ship</h2>
+            </div>
+            <p class="sec-desc">
+              AI accelerates execution, while disciplined human review protects architecture, Shopify admin editability, page speed, and production security.
+            </p>
+          </div>
+
+          <div class="process-strip" id="processStrip"></div>
+
+          <div class="skills-block reveal">
+            <div class="skills-head">
+              <span class="sec-kicker">VERIFIED TECHNICAL MATRIX</span>
+              <h3>Curated Skills</h3>
+            </div>
+            <div class="skills-matrix" id="skillsMatrix"></div>
+          </div>
+
+          <div class="services-block">
+            <div class="skills-head reveal">
+              <span class="sec-kicker">CLIENT ENGAGEMENTS</span>
+              <h3>What I Build</h3>
+            </div>
+            <div class="services-list" id="servicesList"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 4: WARM TACTILE PAPER (#ECE6DC) — ABOUT / CRAFT & IMPACT -->
+      <section class="section chapter-paper chapter-paper-about" id="about" data-theme="paper">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <span class="sec-kicker">EDITION 03 · CRAFT &amp; IMPACT</span>
+              <h2 class="sec-title">Built for Brands That Sell</h2>
+            </div>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-editorial reveal">
+              <p class="about-lead" id="aboutLead"></p>
+              <div class="about-body" id="aboutBody"></div>
+              <div class="impact-strip" id="impactStrip"></div>
+            </div>
+
+            <div class="terminal-spec reveal" aria-label="Developer Profile JSON">
+              <div class="terminal-bar">
+                <span class="t-dot t-dot-accent"></span>
+                <span class="t-dot t-dot-amber"></span>
+                <span class="t-dot"></span>
+                <span class="t-title">iftikhar@lahore ~ profile.json</span>
+              </div>
+              <pre class="terminal-code" id="terminalCode"></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 5: OBSIDIAN FORGE — CONTACT & FOOTER -->
+      <section class="section chapter-forge section-contact" id="contact" data-theme="forge">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <span class="sec-kicker">EDITION 04 · START A PROJECT</span>
+              <h2 class="sec-title">Let's Build Something Great.</h2>
+            </div>
+            <p class="sec-desc">
+              Have a Shopify store, WordPress build, or custom web application in mind? Share the details and I will reply within 24 hours.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <div class="contact-rows">
+                <div class="contact-row">
+                  <span class="c-label">Email</span>
+                  <a href="mailto:muhammadiftikhar.web@gmail.com">muhammadiftikhar.web@gmail.com</a>
+                </div>
+                <div class="contact-row">
+                  <span class="c-label">WhatsApp</span>
+                  <a href="https://wa.me/923467008539" target="_blank" rel="noopener noreferrer">+92 346 7008539 ↗</a>
+                </div>
+                <div class="contact-row">
+                  <span class="c-label">GitHub</span>
+                  <a href="https://github.com/miftikhar8539" target="_blank" rel="noopener noreferrer">github.com/miftikhar8539 ↗</a>
+                </div>
+                <div class="contact-row">
+                  <span class="c-label">Location</span>
+                  <strong>Lahore, Pakistan · Serving PK, EU &amp; US</strong>
+                </div>
+              </div>
+
+              <div class="contact-note">
+                <span class="eyebrow-dot"></span>
+                <span>Currently accepting new Shopify &amp; Full Stack client bookings.</span>
+              </div>
+            </div>
+
+            <form class="contact-form reveal" id="contactForm" novalidate>
+              <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <div class="form-row">
+                <div class="field">
+                  <label for="f-name">Name</label>
+                  <input id="f-name" name="name" type="text" required maxlength="100" autocomplete="name" placeholder="Your name" />
+                </div>
+                <div class="field">
+                  <label for="f-email">Email</label>
+                  <input id="f-email" name="email" type="email" required maxlength="160" autocomplete="email" placeholder="you@company.com" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="f-service">Service Needed</label>
+                <select id="f-service" name="service" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option>Shopify Store Setup</option>
+                  <option>Shopify Custom Themes (Liquid)</option>
+                  <option>Shopify Speed &amp; SEO Optimization</option>
+                  <option>Custom Website Development</option>
+                  <option>WordPress &amp; Business Websites</option>
+                  <option>High Converting Product &amp; Landing Pages</option>
+                  <option>Store Management &amp; Maintenance</option>
+                  <option>Website Redesign &amp; Mobile Fixes</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-details">Project Details</label>
+                <textarea id="f-details" name="message" required maxlength="2500" placeholder="Tell me about your brand, timeline, and goals"></textarea>
+              </div>
+              <button class="btn btn-forge btn-submit magnetic" type="submit" id="f-submit">
+                <span>Send Project Inquiry</span>
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" data-theme="forge">
+      <div class="wrap footer-row">
+        <p>© 2026 Muhammad Iftikhar · Shopify &amp; AI Accelerated Full Stack Developer, Lahore.</p>
+        <div class="footer-links">
+          <a href="https://github.com/miftikhar8539" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://wa.me/923467008539" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="mailto:muhammadiftikhar.web@gmail.com">Email</a>
+          <a href="#top">Back to Top ↑</a>
         </div>
       </div>
-
-    </div>
-
-    <div class="more-row reveal">
-      <span class="label">More on GitHub</span>
-      <a href="https://nova-fit-six.vercel.app" target="_blank" rel="noopener">Nova Fit</a>
-      <a href="https://github.com/miftikhar8539/Quiz-system" target="_blank" rel="noopener">Online Quiz System</a>
-      <a href="https://github.com/miftikhar8539/TicTacToe_ML_Project" target="_blank" rel="noopener">AI Tic Tac Toe</a>
-      <a href="https://github.com/miftikhar8539/AirlineSys" target="_blank" rel="noopener">Airline System Database</a>
-      <a href="https://github.com/miftikhar8539/Minesweepar--Opp-c---" target="_blank" rel="noopener">Minesweeper in C++</a>
-    </div>
+    </footer>
   </div>
-</section>
 
-<section class="section section-alt" id="about">
-  <div class="wrap">
-    <h2 class="section-title reveal">About Me</h2>
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <p class="about-lead">Lahore based Shopify &amp; Full-Stack Web Developer with 1+ year of hands-on experience building fast, conversion focused Shopify stores, WordPress sites and custom full-stack web applications that turn visitors into customers.</p>
-        <p>In collaboration with <strong>Crewbizz</strong>, I have helped launch <strong>10+ live projects</strong> for fashion, wellness, lifestyle and agency brands in Pakistan, Europe and the US, from first theme setup to final launch.</p>
-        <p>My focus is clean Shopify Liquid theme work, fast page speed, solid on-page SEO and layouts that look sharp on every screen. For custom builds I work with React, TypeScript, PHP, Laravel, Python and MySQL.</p>
-        <p>Every project gets the same approach: understand the brand, build for the customer and ship a site that is easy to manage and ready to sell.</p>
+  <!-- Full Height Case Study Drawer (Obsidian Forge & Ivory Editorial Print) -->
+  <div class="drawer-backdrop" id="projectDrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <aside class="drawer-panel" id="drawerPanel">
+      <div class="drawer-top">
+        <span class="drawer-kicker" id="drawerKicker">CASE STUDY</span>
+        <button class="drawer-close" id="drawerClose" type="button" aria-label="Close project drawer">✕</button>
       </div>
-      <div class="terminal reveal" aria-label="Profile summary">
-        <div class="terminal-bar"><i></i><i></i><i></i><span>iftikhar@dev ~</span></div>
-<pre><span class="t-p">$</span> cat profile.json
-{
-  <span class="t-k">"name"</span>: <span class="t-s">"Muhammad Iftikhar"</span>,
-  <span class="t-k">"role"</span>: <span class="t-s">"Shopify &amp; Full-Stack Web Developer"</span>,
-  <span class="t-k">"location"</span>: <span class="t-s">"Lahore, Pakistan"</span>,
-  <span class="t-k">"experience"</span>: <span class="t-s">"1+ year"</span>,
-  <span class="t-k">"projects"</span>: <span class="t-s">"10+ live"</span>,
-  <span class="t-k">"focus"</span>: [<span class="t-s">"Shopify"</span>, <span class="t-s">"WordPress"</span>, <span class="t-s">"Custom Web Apps"</span>, <span class="t-s">"Speed &amp; SEO"</span>],
-  <span class="t-k">"status"</span>: <span class="t-s">"Available for hire"</span>
-}
-<span class="t-p">$</span> <span class="t-cursor"></span></pre>
-      </div>
-    </div>
+      <div class="drawer-content" id="drawerContent"></div>
+    </aside>
   </div>
-</section>
 
-<section class="section section-light" id="skills">
-  <div class="wrap">
-    <h2 class="section-title reveal">Technical Skills</h2>
-    <div class="skills-grid">
-      <div class="skill-module reveal">
-        <h4>Shopify &amp; CMS</h4>
-        <div class="chip-row"><span class="chip">Shopify</span><span class="chip">Shopify Liquid</span><span class="chip">WordPress</span></div>
-      </div>
-      <div class="skill-module reveal">
-        <h4>Frontend</h4>
-        <div class="chip-row"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">React</span></div>
-      </div>
-      <div class="skill-module reveal">
-        <h4>Backend</h4>
-        <div class="chip-row"><span class="chip">PHP</span><span class="chip">Laravel</span><span class="chip">Python</span></div>
-      </div>
-      <div class="skill-module reveal">
-        <h4>Databases</h4>
-        <div class="chip-row"><span class="chip">MySQL</span><span class="chip">SQLite</span></div>
-      </div>
-      <div class="skill-module reveal">
-        <h4>SEO &amp; Performance</h4>
-        <div class="chip-row"><span class="chip">On-page SEO</span><span class="chip">Page Speed</span><span class="chip">Core Web Vitals</span><span class="chip">Responsive Design</span></div>
-      </div>
-      <div class="skill-module reveal">
-        <h4>Tools</h4>
-        <div class="chip-row"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Docker</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section-alt" id="services">
-  <div class="wrap">
-    <h2 class="section-title reveal">Services</h2>
-    <div class="services-grid">
-      <div class="service-card reveal"><span class="service-num">01</span><h3>Shopify Store Setup</h3><p>Complete store builds from scratch: products, collections, payments, shipping and a launch ready setup.</p></div>
-      <div class="service-card reveal"><span class="service-num">02</span><h3>Shopify Custom Themes (Liquid)</h3><p>Custom sections and theme edits in Liquid, built to match your brand and easy to manage from the editor.</p></div>
-      <div class="service-card reveal"><span class="service-num">03</span><h3>Shopify Speed &amp; SEO Optimization</h3><p>Faster load times, cleaner code, image optimization and on-page SEO that helps your store rank and convert.</p></div>
-      <div class="service-card reveal"><span class="service-num">04</span><h3>Custom Website Development</h3><p>Full-stack websites and web apps with React, Laravel and PHP, built around exactly what your business needs.</p></div>
-      <div class="service-card reveal"><span class="service-num">05</span><h3>WordPress &amp; Business Websites</h3><p>Professional WordPress sites for businesses and agencies that are fast, secure and simple to update.</p></div>
-      <div class="service-card reveal"><span class="service-num">06</span><h3>High-Converting Product &amp; Landing Pages</h3><p>Product and landing pages designed to sell, with clear layouts, trust signals and strong calls to action.</p></div>
-      <div class="service-card reveal"><span class="service-num">07</span><h3>Store Management &amp; Maintenance</h3><p>Ongoing product uploads, app setup, content updates and fixes so your store keeps running smoothly.</p></div>
-      <div class="service-card reveal"><span class="service-num">08</span><h3>Website Redesign &amp; Mobile Fixes</h3><p>Modern redesigns and mobile layout fixes that make your site look sharp on every screen size.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section contact-section" id="contact">
-  <div class="wrap">
-    <h2 class="section-title reveal">Get In Touch</h2>
-    <p class="contact-sub reveal">Let's build something great together.</p>
-    <div class="contact-grid">
-      <div class="contact-info reveal">
-        <p>Have a Shopify store, website or web app in mind? Send me the details and I will get back to you within 24 hours.</p>
-        <ul class="info-list">
-          <li>
-            <span class="info-ico"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg></span>
-            <div><small>Email</small><a href="mailto:muhammadiftikhar.web@gmail.com">muhammadiftikhar.web@gmail.com</a></div>
-          </li>
-          <li>
-            <span class="info-ico"><svg viewBox="0 0 24 24"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></span>
-            <!-- WhatsApp number: update here if it changes (wa.me link uses international format without + or 0) -->
-            <div><small>WhatsApp</small><a href="https://wa.me/923467008539" target="_blank" rel="noopener">+92 346 7008539</a></div>
-          </li>
-          <li>
-            <span class="info-ico"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-            <div><small>Location</small><b>Lahore, Pakistan</b></div>
-          </li>
-        </ul>
-        <ul class="socials">
-          <!-- GitHub profile -->
-          <li><a class="soc" data-icon="github" href="https://github.com/miftikhar8539" aria-label="GitHub"></a></li>
-          <!-- Add LinkedIn URL here -->
-          <li><a class="soc" data-icon="linkedin" href="#" aria-label="LinkedIn"></a></li>
-          <!-- WhatsApp (update number here if it changes) -->
-          <li><a class="soc" data-icon="whatsapp" href="https://wa.me/923467008539" aria-label="WhatsApp"></a></li>
-          <!-- Add Instagram URL here -->
-          <li><a class="soc" data-icon="instagram" href="#" aria-label="Instagram"></a></li>
-          <!-- Add Facebook URL here -->
-          <li><a class="soc" data-icon="facebook" href="#" aria-label="Facebook"></a></li>
-          <!-- Add TikTok URL here -->
-          <li><a class="soc" data-icon="tiktok" href="#" aria-label="TikTok"></a></li>
-        </ul>
-      </div>
-
-      <!-- Contact form: sends through FormSubmit (https://formsubmit.co) to the email below.
-           The first message triggers a one time activation email; click "Activate" in it once. -->
-      <form class="contact-form reveal" id="contactForm" action="https://formsubmit.co/muhammadiftikhar.web@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="New project inquiry from portfolio">
-        <input type="hidden" name="_template" value="table">
-        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <div class="form-row">
-          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" required autocomplete="name" placeholder="Your name"></div>
-          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
-        </div>
-        <div class="field">
-          <label for="f-service">Service</label>
-          <select id="f-service" name="service" required>
-            <option value="" disabled selected>Select a service</option>
-            <option>Shopify Store Setup</option>
-            <option>Shopify Custom Themes (Liquid)</option>
-            <option>Shopify Speed &amp; SEO Optimization</option>
-            <option>Custom Website Development</option>
-            <option>WordPress &amp; Business Websites</option>
-            <option>High-Converting Product &amp; Landing Pages</option>
-            <option>Store Management &amp; Maintenance</option>
-            <option>Website Redesign &amp; Mobile Fixes</option>
-            <option>Something else</option>
-          </select>
-        </div>
-        <div class="field"><label for="f-details">Project Details</label><textarea id="f-details" name="message" required placeholder="Tell me about your project, timeline and budget"></textarea></div>
-        <button class="btn btn-primary" type="submit" id="f-submit">Send Message</button>
-        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-      </form>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap footer-inner">
-    <p>&copy; 2026 Muhammad Iftikhar. Shopify &amp; Full-Stack Web Developer, Lahore.</p>
-    <ul class="socials">
-          <!-- GitHub profile -->
-          <li><a class="soc" data-icon="github" href="https://github.com/miftikhar8539" aria-label="GitHub"></a></li>
-          <!-- Add LinkedIn URL here -->
-          <li><a class="soc" data-icon="linkedin" href="#" aria-label="LinkedIn"></a></li>
-          <!-- WhatsApp (update number here if it changes) -->
-          <li><a class="soc" data-icon="whatsapp" href="https://wa.me/923467008539" aria-label="WhatsApp"></a></li>
-          <!-- Add Instagram URL here -->
-          <li><a class="soc" data-icon="instagram" href="#" aria-label="Instagram"></a></li>
-          <!-- Add Facebook URL here -->
-          <li><a class="soc" data-icon="facebook" href="#" aria-label="Facebook"></a></li>
-          <!-- Add TikTok URL here -->
-          <li><a class="soc" data-icon="tiktok" href="#" aria-label="TikTok"></a></li>
-        </ul>
-  </div>
-</footer>
-
-<script>
-// ---- social icons (one definition, used in hero, contact and footer) ----
-const ICONS = {
-  github:'<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>',
-  linkedin:'<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>',
-  whatsapp:'<path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/>',
-  instagram:'<rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/>',
-  facebook:'<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>',
-  tiktok:'<path d="M21 7.917v4.034a9.948 9.948 0 0 1-5-1.951v4.5a6.5 6.5 0 1 1-8-6.326v4.326a2.5 2.5 0 1 0 4 2V3h4.083A6.005 6.005 0 0 0 21 7.917z"/>'
-};
-document.querySelectorAll('.soc[data-icon]').forEach(a=>{
-  // icons still pointing to "#" stay hidden until a real URL is added in the HTML
-  if(a.getAttribute('href') === '#'){ a.closest('li').hidden = true; return; }
-  a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICONS[a.dataset.icon] + '</svg>';
-  if(a.getAttribute('href') !== '#'){ a.target = '_blank'; a.rel = 'noopener'; }
-});
-
-// ---- in-page links: smooth scroll without adding #section to the URL ----
-const scrollMode = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
-document.addEventListener("click", (e)=>{
-  const a = e.target.closest('a[href^="#"]');
-  if(!a) return;
-  e.preventDefault();
-  const id = a.getAttribute("href").slice(1);
-  if(id === "top"){ window.scrollTo({top:0, behavior:scrollMode}); return; }
-  const target = id && document.getElementById(id);
-  if(target) target.scrollIntoView({behavior:scrollMode, block:"start"});
-});
-// if the page was opened with a #hash, keep the URL clean
-if(location.hash) history.replaceState(null, "", location.pathname + location.search);
-
-// ---- mobile nav toggle ----
-const navToggle = document.getElementById('navToggle');
-const navMobile = document.getElementById('navMobile');
-navToggle.addEventListener('click', ()=>{
-  const isOpen = navMobile.classList.toggle('open');
-  navToggle.classList.toggle('open', isOpen);
-  navToggle.setAttribute('aria-expanded', isOpen);
-});
-navMobile.querySelectorAll('a').forEach(a=>{
-  a.addEventListener('click', ()=>{
-    navMobile.classList.remove('open');
-    navToggle.classList.remove('open');
-    navToggle.setAttribute('aria-expanded','false');
-  });
-});
-
-// ---- reveal on scroll ----
-const io = new IntersectionObserver((entries)=>{
-  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
-},{threshold:0.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-
-// ---- contact form (AJAX via FormSubmit, falls back to email app) ----
-const form = document.getElementById('contactForm');
-const statusEl = document.getElementById('formStatus');
-const submitBtn = document.getElementById('f-submit');
-form.addEventListener('submit', async (e)=>{
-  e.preventDefault();
-  if(form._honey.value) return;
-  submitBtn.disabled = true; submitBtn.textContent = 'Sending...';
-  statusEl.className = 'form-status'; statusEl.textContent = '';
-  const data = Object.fromEntries(new FormData(form).entries());
-  try{
-    const res = await fetch('https://formsubmit.co/ajax/muhammadiftikhar.web@gmail.com', {
-      method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify(data)
-    });
-    const out = await res.json().catch(()=>({}));
-    if(!res.ok || String(out.success) === 'false') throw new Error(out.message || 'Request failed');
-    statusEl.className = 'form-status ok';
-    statusEl.textContent = 'Thanks! Your message has been sent. I will reply within 24 hours.';
-    form.reset();
-  }catch(err){
-    const body = `Name: ${data.name}\nEmail: ${data.email}\nService: ${data.service}\n\n${data.message}`;
-    statusEl.className = 'form-status err';
-    statusEl.innerHTML = 'Could not send right now. <a href="mailto:muhammadiftikhar.web@gmail.com?subject=' + encodeURIComponent('Project inquiry: ' + data.service) + '&body=' + encodeURIComponent(body) + '">Send it by email instead</a>.';
-  }finally{
-    submitBtn.disabled = false; submitBtn.textContent = 'Send Message';
-  }
-});
-
-// ---- network canvas (hero background) ----
-const canvas = document.getElementById('net-canvas');
-const ctx = canvas.getContext('2d');
-let W,H,nodes=[];
-function resize(){
-  W = canvas.width = canvas.offsetWidth * devicePixelRatio;
-  H = canvas.height = canvas.offsetHeight * devicePixelRatio;
-}
-function initNodes(){
-  nodes = [];
-  const count = window.innerWidth < 760 ? 9 : 16;
-  for(let i=0;i<count;i++){
-    nodes.push({
-      x:Math.random()*W, y:Math.random()*H,
-      vx:(Math.random()-0.5)*0.25*devicePixelRatio, vy:(Math.random()-0.5)*0.25*devicePixelRatio,
-      r:(Math.random()*1.6+1.6)*devicePixelRatio
-    });
-  }
-}
-window.addEventListener('resize', ()=>{ resize(); initNodes(); });
-resize(); initNodes();
-let pulseT = 0;
-function draw(){
-  ctx.clearRect(0,0,W,H);
-  const maxD = 220*devicePixelRatio;
-  for(let i=0;i<nodes.length;i++){
-    for(let j=i+1;j<nodes.length;j++){
-      const a=nodes[i], b=nodes[j], d=Math.hypot(a.x-b.x, a.y-b.y);
-      if(d < maxD){
-        ctx.strokeStyle = `rgba(79,209,197,${(1-d/maxD)*0.35})`;
-        ctx.lineWidth = devicePixelRatio;
-        ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
-      }
-    }
-  }
-  pulseT += 0.006;
-  for(let i=0;i<3 && i<nodes.length-1;i++){
-    const a=nodes[i], b=nodes[(i+5)%nodes.length], t=(Math.sin(pulseT*2+i)+1)/2;
-    ctx.fillStyle = "#F2A65A";
-    ctx.beginPath(); ctx.arc(a.x+(b.x-a.x)*t, a.y+(b.y-a.y)*t, 2.2*devicePixelRatio, 0, Math.PI*2); ctx.fill();
-  }
-  nodes.forEach(n=>{
-    n.x+=n.vx; n.y+=n.vy;
-    if(n.x<0||n.x>W) n.vx*=-1;
-    if(n.y<0||n.y>H) n.vy*=-1;
-    ctx.fillStyle = "rgba(79,209,197,0.85)";
-    ctx.beginPath(); ctx.arc(n.x,n.y,n.r,0,Math.PI*2); ctx.fill();
-  });
-  requestAnimationFrame(draw);
-}
-if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches) draw();
-</script>
-
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>
