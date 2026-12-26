@@ -1,5 +1,6 @@
 import { startFilm } from './film.js';
 import { startForm } from './form.js';
+import { startJumps } from './jump.js';
 import { startStrip } from './shops.js';
 
 const root = document.documentElement;
@@ -43,6 +44,6 @@ addEventListener('scroll', ask, { passive: true });
 addEventListener('resize', ask);
 look();
 
-if (root.classList.contains('play')) startFilm();
+if (root.classList.contains('play')) { startFilm(); startJumps(); }
 startStrip();
 startForm();

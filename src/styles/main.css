@@ -15,7 +15,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 * { margin: 0; }
-html { font-size: clamp(16px, min(.92vw, 1.7vh), 32px); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { font-size: clamp(16px, min(.92vw, 1.7vh), 32px); -webkit-text-size-adjust: 100%; }
 body { font: 400 1.0625rem/1.6 Outfit, system-ui, sans-serif; color: var(--ink); background: #fff; overflow-x: clip; }
 h1, h2, h3 { font-family: Anton, Impact, sans-serif; font-weight: 400; text-transform: uppercase; line-height: 1.1; text-wrap: balance; }
 h2 { font-size: clamp(2.4rem, 5.6vw, 5.25rem); }
@@ -24,6 +24,7 @@ a { color: inherit; }
 img { display: block; max-width: 100%; height: auto; }
 ul, dl { list-style: none; padding: 0; }
 button, input, textarea { font: inherit; color: inherit; }
+[tabindex="-1"]:focus { outline: none; }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 .unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .wrap { width: 100%; padding-inline: var(--side); }
@@ -72,6 +73,14 @@ button, input, textarea { font: inherit; color: inherit; }
 .hello h1 { font-size: clamp(1.9rem, min(3.5vw, 6svh), 3.6rem); line-height: 1.16; }
 .hello-side { display: grid; gap: 2.6svh; }
 .hello-side p { font-size: clamp(1rem, 1.25vw, 1.2rem); max-width: 34em; }
+
+/* The same cut closes and opens when a link leads far away */
+.curtain { position: fixed; inset: 0; z-index: 40; overflow: hidden; pointer-events: none; }
+.curtain i { position: absolute; inset: 0; visibility: hidden; transition: transform .45s cubic-bezier(.5, 0, .1, 1), visibility 0s .45s; }
+.curtain i:first-child { background: var(--red); clip-path: polygon(0 0, 100% 0, 100% calc(50% - var(--half) + 1px), 0 calc(50% + var(--half) + 1px)); transform: translate3d(0, calc(-51% - var(--half)), 0); }
+.curtain i:last-child { background: var(--blue); clip-path: polygon(0 calc(50% + var(--half)), 100% calc(50% - var(--half)), 100% 100%, 0 100%); transform: translate3d(0, calc(51% + var(--half)), 0); }
+.curtain.shut { pointer-events: auto; }
+.curtain.shut i { visibility: visible; transform: none; transition: transform .34s cubic-bezier(.5, 0, .2, 1); }
 
 /* Film: one stage that stays while the page scrolls through it */
 .film { position: relative; background: var(--ink); color: var(--cotton); }
@@ -295,6 +304,5 @@ form .btn { justify-self: start; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }

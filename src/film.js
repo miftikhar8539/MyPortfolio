@@ -85,6 +85,7 @@ export function startFilm() {
   function frame(time) {
     const span = Math.min(64, time - last);
     last = time;
+    if (Math.abs(goal - now) > 1.4) now = goal; // a jump, not a scroll
     now += (goal - now) * (1 - Math.exp(-span / 85));
     if (Math.abs(goal - now) < 0.0008) now = goal;
     paint(time);
