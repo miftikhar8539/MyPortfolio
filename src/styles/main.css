@@ -182,7 +182,7 @@ section { scroll-margin-top: var(--bar); }
 
 /* About */
 .about { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1fr); gap: 6vw; align-items: end; padding: 0 var(--side) 0 0; }
-.portrait { position: relative; align-self: end; aspect-ratio: .8; --rise: 6.7vw; --band: 9vw; background: var(--red); clip-path: polygon(0 var(--rise), 100% 0, 100% 100%, 0 100%); }
+.portrait { position: relative; align-self: end; aspect-ratio: .74; --rise: 6.7vw; --band: 7vw; background: var(--red); clip-path: polygon(0 var(--rise), 100% 0, 100% 100%, 0 100%); }
 .portrait picture { position: absolute; inset: 0; background: var(--cotton); clip-path: polygon(0 calc(var(--rise) + var(--band)), 100% var(--band), 100% 100%, 0 100%); }
 .portrait img { position: absolute; bottom: 0; left: 50%; translate: -50% 0; width: min(100%, 720px); mix-blend-mode: multiply; }
 .about-text { display: grid; gap: 20px; padding-bottom: clamp(72px, 9vw, 150px); }
@@ -229,7 +229,7 @@ form .btn { justify-self: start; }
 .lost .hello { top: calc(var(--cy) + var(--half) + 5svh); }
 
 /* Upright screens: phones, and tablets held upright */
-@media (max-width: 799px), (max-aspect-ratio: 9/10) {
+@media (max-width: 799px) and (max-aspect-ratio: 13/10), (max-aspect-ratio: 9/10) {
   .opening { --w: min(90vw, 88svh); --cy: max(27svh, calc(var(--bar) + var(--w) * .235 + 1.5svh)); }
   .hello { grid-template-columns: 1fr; gap: 2.4svh; top: calc(var(--cy) + var(--w) * .154 + 4.2svh); }
   .hello h1 { font-size: clamp(1.8rem, min(11.8vw, 6.2svh), 5.4rem); line-height: 1.14; }
@@ -253,7 +253,7 @@ form .btn { justify-self: start; }
 }
 
 /* Phones held sideways: little height */
-@media (max-height: 500px) and (min-aspect-ratio: 13/10) {
+@media (max-height: 500px) and (min-aspect-ratio: 13/10), (max-height: 600px) and (max-width: 999px) and (min-aspect-ratio: 13/10) {
   :root { --bar: 56px; }
   .opening { --w: min(80vw, 118svh); --cy: calc(var(--bar) + var(--w) * .2 + 2svh); }
   .hello { width: 90vw; grid-template-columns: 1.3fr 1fr; align-items: center; top: calc(var(--cy) + var(--w) * .154 + 5svh); }
@@ -263,7 +263,7 @@ form .btn { justify-self: start; }
   .play .bill { gap: 6px; align-self: start; }
   .bill h3 { font-size: 2.3rem; }
   .play .bill .made, .play .seats { display: none; }
-  .play figcaption { top: calc(100% + 8px); left: -20%; right: -20%; font-size: 1rem; }
+  .play figcaption { top: calc(100% + 8px); left: -30%; right: -5%; font-size: 1rem; }
   .play .chapters { bottom: 0; width: 34vw; }
 }
 

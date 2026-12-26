@@ -11,7 +11,7 @@ const shot = (id, [alt, line], i) => {
   const file = `/work/${id}-${i + 1}`;
   return `<figure class="shot" data-shot="${i}">
           <picture>
-            <source media="(max-width: 799px), (max-aspect-ratio: 9/10)" type="image/avif" srcset="${file}-phone.avif" width="780" height="1000">
+            <source media="(max-width: 799px) and (max-aspect-ratio: 13/10), (max-aspect-ratio: 9/10)" type="image/avif" srcset="${file}-phone.avif" width="780" height="1000">
             <source type="image/avif" srcset="${file}-960.avif 960w, ${file}.avif 1600w" sizes="62vw" width="1600" height="1000">
             <img src="${file}-960.webp" alt="${esc(alt)}" width="960" height="600" loading="lazy" decoding="async">
           </picture>
