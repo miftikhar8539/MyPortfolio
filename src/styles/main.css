@@ -184,7 +184,7 @@ section { scroll-margin-top: var(--bar); }
 .about { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1fr); gap: 6vw; align-items: end; padding: 0 var(--side) 0 0; }
 .portrait { position: relative; align-self: end; aspect-ratio: .74; --rise: 6.7vw; --band: 7vw; background: var(--red); clip-path: polygon(0 var(--rise), 100% 0, 100% 100%, 0 100%); }
 .portrait picture { position: absolute; inset: 0; background: var(--cotton); clip-path: polygon(0 calc(var(--rise) + var(--band)), 100% var(--band), 100% 100%, 0 100%); }
-.portrait img { position: absolute; bottom: 0; left: 50%; translate: -50% 0; width: min(100%, 720px); mix-blend-mode: multiply; }
+.portrait img { position: absolute; bottom: 0; left: 50%; translate: -50% 0; width: 100%; mix-blend-mode: multiply; }
 .about-text { display: grid; gap: 20px; padding-bottom: clamp(72px, 9vw, 150px); }
 .about-text p { max-width: 36em; font-size: clamp(1.0625rem, 1.3vw, 1.2rem); }
 .skills { margin-top: 12px; border-top: 2px solid var(--ink); }
