@@ -1,17 +1,17 @@
+import { resolve } from 'node:path';
 import { defineConfig } from 'vite';
-import { fileURLToPath } from 'node:url';
+import { fill } from './render.js';
+import vercel from './vercel.json' with { type: 'json' };
 
-// Strict E: drive workspace configuration — cache and dist stay local inside this repo.
+// The local preview sends the same security headers as the live site.
+const headers = Object.fromEntries(vercel.headers[0].headers.map(({ key, value }) => [key, value.replace('; upgrade-insecure-requests', '')]));
+delete headers['Strict-Transport-Security'];
+
 export default defineConfig({
-  root: fileURLToPath(new URL('.', import.meta.url)),
-  publicDir: fileURLToPath(new URL('./public', import.meta.url)),
-  cacheDir: fileURLToPath(new URL('./.vite', import.meta.url)),
-  server: { port: 5173, strictPort: false },
-  preview: { port: 4173, strictPort: false },
+  plugins: [{ name: 'content', transformIndexHtml: { order: 'pre', handler: fill } }],
   build: {
-    outDir: 'dist',
     assetsDir: 'bundles',
-    emptyOutDir: true,
-    sourcemap: false,
+    rollupOptions: { input: { home: resolve(import.meta.dirname, 'index.html'), missing: resolve(import.meta.dirname, '404.html') } },
   },
+  preview: { headers },
 });
