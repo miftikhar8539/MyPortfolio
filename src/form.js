@@ -37,14 +37,16 @@ export function startForm() {
     button.disabled = true;
     button.textContent = 'Sending';
     say('');
+    const slow = setTimeout(() => say('Still sending. The mail service can take a few seconds.'), 3000);
     try {
       const answer = await fetch(`https://formsubmit.co/ajax/${MAIL}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({ ...data, _subject: `Portfolio message from ${data.name}`, _template: 'table' }),
-        signal: AbortSignal.timeout(15000),
+        signal: AbortSignal.timeout(45000),
       });
       const result = await answer.json().catch(() => ({}));
+      clearTimeout(slow);
       if (!answer.ok || String(result.success) === 'false') throw new Error('not sent');
       form.reset();
       say('Your message is on its way. I will answer within 24 hours.');
@@ -52,6 +54,7 @@ export function startForm() {
       const body = `Name: ${data.name}\nEmail: ${data.email}\nSite: ${data.site}\n\n${data.message}`;
       say('The message did not go through.', `mailto:${MAIL}?subject=${encodeURIComponent('Message from the portfolio')}&body=${encodeURIComponent(body)}`);
     } finally {
+      clearTimeout(slow);
       button.disabled = false;
       button.textContent = 'Send the message';
     }
