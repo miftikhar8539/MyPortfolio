@@ -48,7 +48,8 @@ export const PROJECTS = [
 
 export const SHOPS = [
   ['hijabaya', 'Hijabaya', 'Shopify shop for abayas and hijabs, Netherlands', 'https://www.hijabaya.nl/'],
-  ['grounding', 'Grounding Force', 'Shopify shop for grounding sheets and mats', 'https://groundingforce.com/'],
+  ['royal', 'Royal Properties', 'WordPress website of a real estate company, Lahore', 'https://royalpropertiesofficial.com/'],
+  ['grounding', 'Grounding Force', 'Shopify shop on the Dawn theme, grounding sheets and mats', 'https://groundingforce.com/'],
   ['jwsteel', 'JW Steel Crafts', 'Shopify shop for handmade knives and axes', 'https://www.jwsteelcrafts.com/'],
   ['avele', 'Studio Avele', 'Shopify shop for swimwear and clothing, Canada', 'https://studioavele.com/'],
   ['kiran', 'Kiran Apparel', 'Shopify shop for womenswear, Lahore. No longer online', null],
