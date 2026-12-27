@@ -212,7 +212,7 @@ legend, .field label { padding: 0; margin-bottom: 9px; font-weight: 600; color: 
 .tik h2 { color: #fff; }
 .tik h2 b { font-weight: 600; }
 .tik p { max-width: 30em; color: #cfdff5; }
-.tik .btn { margin-top: 20px; }
+.tik .acts { margin-top: 20px; }
 .tik :focus-visible { outline-color: #fff; }
 
 /* ---------- Work pictures ---------- */
